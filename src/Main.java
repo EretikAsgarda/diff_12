@@ -8,6 +8,7 @@ public class Main {
         String middleName = "Ivanovich";
         String lastName = "Ivanov";
 
+
         // Формирование полного Ф. И. О. в формате «Фамилия Имя Отчество»
         String fullName = lastName + " " + firstName + " " + middleName;
 
