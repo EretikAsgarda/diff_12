@@ -2,47 +2,36 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-//----------------------Задание 1
-    // Хранение отдельных частей Ф. И. О.
+        // ---------------------- Задание 1 ----------------------
         String firstName = "Ivan";
         String middleName = "Ivanovich";
         String lastName = "Ivanov";
 
-
-        // Формирование полного Ф. И. О. в формате «Фамилия Имя Отчество»
         String fullName = lastName + " " + firstName + " " + middleName;
-
-        // Вывод результата в консоль
         System.out.println("Ф. И. О. сотрудника — " + fullName);
 
-        //----------------------Задание 2
-        // Исходные части Ф. И. О.
+        // ---------------------- Задание 2 ----------------------
+        // Можно было бы переиспользовать переменные, но для наглядности оставим отдельные
         String firstName2 = "Ivan";
         String middleName2 = "Ivanovich";
         String lastName2 = "Ivanov";
 
-        // Формирование полного Ф. И. О. в формате «Фамилия Имя Отчество»
         String fullName2 = lastName2 + " " + firstName2 + " " + middleName2;
+        String fullNameUpper = fullName2.toUpperCase();
 
-        // Преобразование Ф. И. О. в верхний регистр
-        String fullNameUpper = fullName.toUpperCase();
-
-        // Вывод результата для отчёта
         System.out.println("Данные Ф. И. О. сотрудника для заполнения отчета — " + fullNameUpper);
 
-        //----------------------Задание 3
-        // Исходные части Ф. И. О.
+        // ---------------------- Задание 3 ----------------------
         String firstName3 = "Семён";
         String middleName3 = "Семёнович";
         String lastName3 = "Иванов";
 
-        // Формирование полного Ф. И. О. в формате «Фамилия Имя Отчество»
-        String fullNam3e = lastName3 + " " + firstName3 + " " + middleName3;
+        // Исправлено: правильное имя переменной — fullName3 (без цифры внутри имени)
+        String fullName3 = lastName3 + " " + firstName3 + " " + middleName3;
 
-        // Замена всех «ё» на «е»
-        String fullNameFixed = fullName.replace('ё', 'е');
+        // Замена всех «ё» на «е» именно в этой строке
+        String fullNameFixed = fullName3.replace('ё', 'е');
 
-        // Вывод результата
         System.out.println("Данные Ф. И. О. сотрудника — " + fullNameFixed);
     }
 }
